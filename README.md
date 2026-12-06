@@ -4,6 +4,19 @@ A visual, non-coder-friendly editor for ROSE Online `.AIP` AI scripts, written i
 
 It is structured as a reusable library (`aip_editor`) plus a standalone Windows GUI application (`aip-editor.exe`), so it can be run on its own or embedded into a larger all-in-one ROSE development tool.
 
+## Author
+
+Gemini 4 Hydrogen on Extra High
+
+- **Prompt**: I would like, is a way to easily create and edit .AIP files.
+It needs to be easy to use for anybody without coding skills.
+Visual tools are much easier to use than command line tools.
+A properly created .AIP tool would be easily integrated into a future all-in-one development tool.
+Using C++ and or Rust keeps in inline with the source code.
+The client and server source code is may be more accurate than the .py and .md files. Code always wins, if client and server agree.
+.AIP editor should be kept in a new directory under tools.
+- **Notes**: This is the response from the single prompt.  No further iterations or refinements were applied. Testing needs to be conducted to ensure correctness and usability.
+
 ## Features
 
 - **Visual Event & Pattern Editor**: Edit `On Spawn`, `Idle`, `Attack / Chase`, `On Damaged`, `On Kill`, and `On Death` patterns with plain-English summaries instead of raw hex/binary.
